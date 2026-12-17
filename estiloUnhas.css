@@ -1,0 +1,42 @@
+@charset "UTF-8";
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+
+body{
+    background-color: rgb(238, 186, 231);
+}
+header{
+    background-color: rgb(255, 166, 221);
+    padding: 10px;
+    color: rgb(122, 120, 120);
+}
+#centro{
+    display: flex;
+    justify-content: space-evenly;
+}
+.principal{
+    margin: 10px;
+    width: 200px;
+    height: 250px;
+    text-align: center;
+}
+
+.principal2{
+    margin: 10px;
+  background-image: url(imagens/img-luciele.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+    border: solid rgb(131, 75, 101);
+    width: 200px;
+    height: 250px;
+}
+button{
+    padding: 10px;
+    background-color: rgb(84, 151, 18);
+    color: white;
+}

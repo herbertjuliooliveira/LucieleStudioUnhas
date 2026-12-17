@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estiloUnhas.css">
+    <title>Luciele StudioUnhas</title>
+
+    <script src="https://kit.fontawesome.com/db59b4a150.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <header>
+        <h4>Luciele Costa</h4>
+        <h5>Studio de Unhas</h5>
+    </header>
+
+    <div id="centro">
+
+        <div class="principal">
+            <h1>Beleza e cuidado</h1>
+            <h2>para suas Unhas</h2>
+            <br> <br> <br>
+            <a href="https://wa.me/5577999403034" target="_blank"> <button> <i class="fa-brands fa-whatsapp"></i> Agendar horario</button></a>
+        </div>
+        <div class="principal2"></div>
+
+    </div>
+
+    <div>
+
+        <h1><i class="fa-solid fa-check"></i>
+           Qualidade em cada detalhe
+        </h1>
+        <h1><i class="fa-solid fa-heart"></i>
+           Atendimento personalizado
+        </h1>
+        <h1><i class="fa-brands fa-web-awesome"></i>
+            Higiene e segurança
+        </h1>
+
+    </div>
+   
+
+
+
+
+
+</body>
+</html>
