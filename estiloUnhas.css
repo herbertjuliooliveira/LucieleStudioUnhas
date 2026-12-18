@@ -40,6 +40,7 @@ svg{
     height: 250px;
     text-align: center;
     color: rgb(145, 87, 116);
+
 }
 #beleza{
     color: rgb(133, 62, 83);
@@ -76,8 +77,25 @@ img{
   border-radius: 15px;
   
 }
-
-
+.tbl{
+    text-align: center;
+    width: 400px;
+    border-radius: 30px;
+    margin: auto;
+    padding: 10px;
+    background-color: rgb(214, 174, 125);
+}
+table{
+   margin: auto;
+   border: solid pink;
+   border-radius: 10px;
+}
+td{
+    background-color: brown;
+    height: 200px;
+    border-radius: 10px;
+    padding: 10px;
+}
 
 
 footer{
