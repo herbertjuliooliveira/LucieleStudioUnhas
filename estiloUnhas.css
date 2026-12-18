@@ -10,6 +10,9 @@
 body{
     background-color: rgb(255, 255, 255);
 }
+main{
+    flex: 1;
+}
 header{
     background-color: rgb(255, 166, 221);
     padding: 10px;
@@ -72,6 +75,7 @@ img{
 
 
 footer{
+    width: 100%;
     background-color: bisque;
    display: block;
     margin: auto;
