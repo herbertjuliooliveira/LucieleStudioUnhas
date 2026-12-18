@@ -3,6 +3,7 @@
 *{
     margin: 0px;
     padding: 0px;
+    box-sizing: border-box;
 }
 
 
@@ -89,12 +90,18 @@ table{
    margin: auto;
    border: solid pink;
    border-radius: 10px;
+ 
 }
-td{
+th{
     background-color: brown;
-    height: 200px;
+    height: 150px;
     border-radius: 10px;
-    padding: 10px;
+    width: 50px;
+}
+.imgtbl{
+    width: 110px;
+    height: 100px;
+    margin-top: 0  ;
 }
 
 
