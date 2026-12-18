@@ -11,8 +11,6 @@
 body{
     background-color: rgb(255, 255, 255);
     min-height: 100vh;
-    display: flex;
-    flex-direction: column;
 }
 main{
     flex: 1;
@@ -103,7 +101,64 @@ th{
     height: 100px;
     margin-top: 0  ;
 }
-
+table{
+    border: 2px solid black;
+    margin: 10px auto;
+    width: 70%;
+    height: 9em;
+}
+td{
+    background-color: blue;
+    text-align: center;
+    border-radius: 1em;
+}
+.h2{
+    display: block;
+    text-align: center;
+}
+.h2cbl{
+    margin: auto;
+    text-align: center;
+    border-top: 3px solid blueviolet;
+    border-radius: 10px;
+    width: 50%;
+    font-variant: small-caps;
+}
+.carrossel{
+    margin: 7px auto;
+    width: 70%;
+    border: 2px solid black;
+    display: flex;
+    overflow-x: auto;
+    background-color: rgb(22, 22, 22);
+    border-radius: 10px;
+}
+.carrossel::-webkit-scrollbar{
+    display: none;
+}
+.grupo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    animation: spin 5s infinite linear;
+    padding-right: 2px;
+}
+.card{
+    flex: 0 0 5em;
+    height: 5em;
+    width: 7em;
+    padding: 1em;
+    background-color: aqua;
+    border-radius: 10px;
+    text-align: center;
+    align-content: center;
+}
+@keyframes spin{
+    from {translate: 0;}
+    to {translate: -100%;}
+}
 
 footer{
     width: 100%;
