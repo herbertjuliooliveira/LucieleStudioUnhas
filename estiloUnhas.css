@@ -1,12 +1,12 @@
 @charset "UTF-8";
 
-*{
+@media (max-width:767){
+    *{
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
-}
 
-
+    }
 
 body{
     background-color: rgb(255, 255, 255);
@@ -25,20 +25,21 @@ svg{
 }
 #centro{
     display: flex;
-    justify-content: space-evenly;
-    background-color: antiquewhite;
+    flex-direction: column-reverse;
     width: 90%;
     margin: auto;
     border-radius: 20px;
     border: solid salmon 1px;
+    background-color: blanchedalmond;
 }
 .principal{
  
     margin: 10px;
-    width: 200px;
+    width: 300px;
     height: 250px;
     text-align: center;
     color: rgb(145, 87, 116);
+    
 
 }
 #beleza{
@@ -51,7 +52,7 @@ svg{
   background-repeat: no-repeat;
   background-size: cover;
     border: solid rgb(131, 75, 101);
-    width: 200px;
+    width: 400px;
     height: 264px;
     border-radius: 10px;
     box-shadow: 5px 5px 7px;
@@ -83,6 +84,7 @@ img{
     margin: auto;
     padding: 10px;
     background-color: rgb(214, 174, 125);
+    font-size: 10px;
 }
 table{
    margin: auto;
@@ -172,3 +174,174 @@ footer{
     text-decoration: none;
 
 }
+    }
+
+@media (max-width: 860px){
+    *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+
+body{
+    background-color: rgb(255, 255, 255);
+    min-height: 100vh;
+}
+main{
+    flex: 1;
+}
+header{
+    background-color: darksalmon;
+    text-align: center;
+    padding-top: 10px;
+}
+svg{
+    display: block;
+}
+#centro{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    background-color: antiquewhite;
+    width: 90%;
+    margin: auto;
+    border-radius: 20px;
+    border: solid salmon 1px;
+}
+.principal{
+ 
+    margin: 10px auto;
+    width: 200px;
+    height: 250px;
+    text-align: center;
+    color: rgb(145, 87, 116);
+
+}
+#beleza{
+    color: rgb(133, 62, 83);
+}
+
+.principal2{
+    margin: 10px auto;
+  background-image: url(imagens/img-luciele.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+    border: solid rgb(131, 75, 101);
+    width: 300px;
+    height: 364px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 7px;
+}
+button{
+    padding: 10px;
+    background-color: rgb(131, 1, 45);
+    color: white;
+    border: solid palevioletred;
+    border-radius: 15px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(238, 138, 171);
+    transition-duration: 0,5s;
+    color: rgb(59, 7, 23);
+    border: solid plum;
+}
+img{
+    width: 200px ;
+    height: 240px;
+  margin: 30px;
+  border-radius: 15px;
+  
+}
+.tbl{
+    text-align: center;
+    width: 200px;
+    border-radius: 30px;
+    margin:  auto;
+    padding: 10px;
+    background-color: rgb(214, 174, 125);
+    font-size: 1em;
+    border-bottom: 1px solid blue ;
+}
+.tblImg{
+    width: 100px;
+    height: 90px;
+    margin-top: 0  ;
+}
+table{
+  
+    margin: 0 auto ;
+    width: 50%;
+    height: 5em;
+    border-top: 1px solid blue;
+    border-radius: 1em;
+}
+td{
+    background-color: blue;
+    text-align: center;
+    border-radius: 1em;
+}
+.h2{
+    display: block;
+    text-align: center;
+}
+.h2cbl{
+    margin: auto;
+    text-align: center;
+    border-top: 3px solid blueviolet;
+    border-radius: 10px;
+    width: 50%;
+    font-variant: small-caps;
+}
+.carrossel{
+    margin: 7px auto;
+    width: 70%;
+    border: 2px solid black;
+    display: flex;
+    overflow-x: auto;
+    background-color: rgb(22, 22, 22);
+    border-radius: 10px;
+}
+.carrossel::-webkit-scrollbar{
+    display: none;
+}
+.grupo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    animation: spin 5s infinite linear;
+    padding-right: 2px;
+}
+.card{
+    flex: 0 0 5em;
+    height: 5em;
+    width: 7em;
+    padding: 1em;
+    background-color: aqua;
+    border-radius: 10px;
+    text-align: center;
+    align-content: center;
+}
+@keyframes spin{
+    from {translate: 0;}
+    to {translate: -100%;}
+}
+
+footer{
+    width: 100%;
+    background-color: bisque;
+   display: block;
+    margin: auto;
+    text-align: center;
+}
+.rodape{
+    color: gray;
+    text-decoration: none;
+
+}
+}
+
