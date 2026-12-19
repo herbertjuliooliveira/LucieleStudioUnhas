@@ -37,7 +37,7 @@ svg{
 .principal{
  
     margin: 10px auto;
-    width: 200px;
+    width: 300px;
     height: 250px;
     text-align: center;
     color: rgb(145, 87, 116);
@@ -181,8 +181,8 @@ footer{
 
 
 body{
-    background-color: rgb(255, 255, 255);
-    min-height: 100vh;
+  background-color: rgb(206, 176, 203);
+    min-height: auto;
 }
 main{
     flex: 1;
@@ -190,8 +190,20 @@ main{
 header{
     background-color: darksalmon;
     text-align: center;
-    padding-top: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0px 0px 10px 10px;
+    color: white;
 }
+.cbclh a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    margin-right: 10px;
+    cursor: pointer;
+}
+
 svg{
     display: block;
 }
@@ -201,15 +213,15 @@ svg{
     justify-content: center;
     background-color: antiquewhite;
     width: 90%;
-    margin: auto;
+    margin:10px auto;
     border-radius: 20px;
     border: solid salmon 1px;
 }
 .principal{
  
     margin: 10px auto;
-    width: 200px;
-    height: 250px;
+    width: 350px;
+    height: 150px;
     text-align: center;
     color: rgb(145, 87, 116);
 
@@ -230,7 +242,8 @@ svg{
     box-shadow: 2px 3px 5px;
 }
 button{
-    padding: 10px;
+    width: 100px;
+    padding: 5px;
     background-color: rgb(131, 1, 45);
     color: white;
     border: solid palevioletred;
@@ -270,11 +283,11 @@ table{
     margin: 0 auto ;
     width: 50%;
     height: 5em;
-    border-top: 1px solid blue;
+    border-top: 1px solid rgb(145, 145, 173);
     border-radius: 1em;
 }
 td{
-    background-color: blue;
+    background-color: rgb(238, 190, 230);
     text-align: center;
     border-radius: 1em;
 }
@@ -283,9 +296,9 @@ td{
     text-align: center;
 }
 .h2cbl{
-    margin: auto;
+    margin: 10px auto;
     text-align: center;
-    border-top: 3px solid blueviolet;
+    border-top: 3px solid rgb(238, 204, 228);
     border-radius: 10px;
     width: 50%;
     font-variant: small-caps;
@@ -293,10 +306,10 @@ td{
 .carrossel{
     margin: 7px auto;
     width: 70%;
-    border: 2px solid black;
+    border: 2px solid rgb(99, 97, 97);
     display: flex;
     overflow-x: auto;
-    background-color: rgb(22, 22, 22);
+    background-color: rgb(112, 112, 112);
     border-radius: 10px;
 }
 .carrossel::-webkit-scrollbar{
