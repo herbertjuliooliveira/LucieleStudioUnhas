@@ -350,3 +350,181 @@ footer{
 }
 }
 
+@media(max-width:2000px){
+       *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+
+
+body{
+  background-image: url(imagens/fundo01.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+    min-height: auto;
+}
+main{
+    flex: 1;
+}
+header{
+    background-color: rgba(236, 184, 219, 0.747);
+    text-align: center;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0px 0px 10px 10px;
+    color: rgb(97, 97, 97);
+}
+.cbclh a{
+    text-decoration: none;
+     color: rgb(97, 97, 97);
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+#centro{
+    display: flex;
+    justify-content: center;
+    background-color: rgba(248, 226, 246, 0.788);
+    width: 90%;
+    margin:10px auto;
+    border-radius: 20px;
+    border: solid rgb(245, 224, 238) 1px;
+}
+.principal{
+ 
+    margin: 100px auto;
+    width: 350px;
+    height: 150px;
+    text-align: center;
+    color: rgb(187, 131, 159);
+
+}
+#beleza{
+    color: rgb(134, 62, 83);
+}
+
+.principal2{
+    margin: 10px auto;
+  background-image: url(imagens/img-luciele.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+    border: solid rgb(131, 75, 101);
+    width: 300px;
+    height: 364px;
+    border-radius: 10px;
+    box-shadow: 2px 3px 5px;
+}
+button{
+    width: 200px;
+    padding: 5px;
+    background-color: rgb(201, 135, 157);
+    color: white;
+    border: solid palevioletred;
+    border-radius: 15px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(238, 138, 171);
+    transition-duration: 0,5s;
+    color: rgb(59, 7, 23);
+    border: solid plum;
+}
+img{
+    width: 200px ;
+    height: 240px;
+  margin: 30px;
+  border-radius: 15px;
+  
+}
+.tbl{
+    text-align: center;
+    width: 200px;
+    border-radius: 30px;
+    margin:  auto;
+    padding: 10px;
+    background-color: rgba(245, 230, 212, 0.795);
+    font-size: 1em;
+    border-bottom: 2px solid rgb(252, 167, 226) ;
+}
+.tblImg{
+    width: 100px;
+    height: 90px;
+}
+table{
+  
+    margin: 0 auto ;
+    border-top: 2px solid rgb(241, 183, 237);
+    border-radius: 1em;
+}
+td{
+    background-color: rgba(224, 186, 216, 0.692);
+    text-align: center;
+    border-radius: 1em;
+}
+.h2{
+    display: block;
+    text-align: center;
+}
+.h2cbl{
+    margin: 10px auto;
+    text-align: center;
+    border-top: 3px solid rgb(238, 204, 228);
+    border-radius: 10px;
+    width: 50%;
+    font-variant: small-caps;
+}
+.carrossel{
+    margin: 7px auto;
+    width: 40%;
+    border: 2px solid rgb(99, 97, 97);
+    display: flex;
+    overflow-x: auto;
+    background-color: rgba(196, 171, 194, 0.507);
+    border-radius: 10px;
+}
+.carrossel::-webkit-scrollbar{
+    display: none;
+}
+.grupo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    animation: spin 5s infinite linear;
+    padding-right: 2px;
+}
+.card{
+    flex: 0 0 5em;
+    height: 5em;
+    width: 7em;
+    padding: 1em;
+    background-color: aqua;
+    border-radius: 10px;
+    text-align: center;
+    align-content: center;
+}
+@keyframes spin{
+    from {translate: 0;}
+    to {translate: -100%;}
+}
+
+footer{
+    width: 100%;
+    background-color: rgb(255, 196, 226);
+   display: block;
+    margin: auto;
+    text-align: center;
+    color: rgb(73, 72, 72);
+}
+.rodape{
+    color: gray;
+    text-decoration: none;
+
+}
+}
